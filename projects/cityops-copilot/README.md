@@ -36,6 +36,13 @@ python -m cityops.pipeline --days 14 --refresh
 streamlit run app/streamlit_app.py
 ```
 
+## Prime Intellect bounty (Verifiers)
+
+We include a verifier environment that scores policy recommendations for **format + grounding + evidence**.
+
+- **Docs**: `projects/cityops-copilot/primeintellect/README.md`
+- **Prime environments tooling**: see `https://docs.primeintellect.ai/tutorials-environments/install` and `https://docs.primeintellect.ai/tutorials-environments/evaluating`
+
 ## Environment
 
 - **`DATASF_APP_TOKEN`** (optional): DataSF app token (higher rate limits). If unset, requests are unauthenticated.
