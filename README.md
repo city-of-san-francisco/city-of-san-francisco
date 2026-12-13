@@ -374,3 +374,4 @@ Found a new API or dataset? Submit a pull request to add it. Please include:
 ## License
 
 This guide is provided for informational purposes. Individual datasets and APIs are subject to their respective terms of use. Most San Francisco open data is provided under open data policies encouraging reuse.
+
