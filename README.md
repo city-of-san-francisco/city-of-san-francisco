@@ -10,6 +10,63 @@
 
 A comprehensive guide to publicly available APIs and open datasets for building applications on San Francisco civic data. All resources are free to use and cover city services, transportation, public safety, health, housing, business, and more.
 
+## DataSF in 3D
+
+Explore how [Vim3D San Francisco Starter](https://github.com/city-of-san-francisco/vim3d-sf-starter) turns DataSF and other public data into 3D views of housing, transportation, public services, and the coastal landscape.
+
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <a href="https://github.com/city-of-san-francisco/vim3d-sf-starter/blob/main/.agents/skills/sf-zoning-envelope/SKILL.md"><img src="https://raw.githubusercontent.com/city-of-san-francisco/assets/main/renders/downtown-zoning.jpg" alt="Downtown zoning districts and translucent height envelopes" width="280" /></a><br />
+      <sub>Downtown Zoning</sub>
+    </td>
+    <td align="center" width="50%">
+      <a href="https://raw.githubusercontent.com/city-of-san-francisco/assets/main/renders/downtown-zoning-closeup.jpg"><img src="https://raw.githubusercontent.com/city-of-san-francisco/assets/main/renders/downtown-zoning-closeup.jpg" alt="Close-up of height envelopes and color-coded buildings" width="280" /></a><br />
+      <sub>Height Envelope Close-Up</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <a href="https://raw.githubusercontent.com/city-of-san-francisco/assets/main/renders/downtown-zoning-live-before-after.jpg"><img src="https://raw.githubusercontent.com/city-of-san-francisco/assets/main/renders/downtown-zoning-live-before-after.jpg" alt="Live zoning layers before and during a camera pan" width="280" /></a><br />
+      <sub>Live Layers While Panning</sub>
+    </td>
+    <td align="center" width="50%">
+      <a href="https://github.com/city-of-san-francisco/vim3d-sf-starter#civic-pulse-development-and-311-in-soma"><img src="https://raw.githubusercontent.com/city-of-san-francisco/assets/main/renders/civic-pulse-overview-and-zoom.jpg" alt="Overview and low-angle views of SoMa showing development projects and 311 cases" width="280" /></a><br />
+      <sub>Civic Pulse</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <a href="https://github.com/city-of-san-francisco/vim3d-sf-starter/blob/main/.agents/skills/embarcadero-flood-sim/SKILL.md"><img src="https://raw.githubusercontent.com/city-of-san-francisco/assets/main/renders/embarcadero-flood-storm-surge.jpg" alt="Modeled storm-surge inundation along the Embarcadero and at the Ferry Building" width="280" /></a><br />
+      <sub>Embarcadero Flood Simulation</sub>
+    </td>
+    <td align="center" width="50%">
+      <a href="https://github.com/city-of-san-francisco/vim3d-sf-starter#housing-permits-and-the-affordable-housing-pipeline"><img src="https://raw.githubusercontent.com/city-of-san-francisco/assets/main/renders/sf-permits-housing-hero.png" alt="Housing permit and affordable housing pipeline markers across the skyline from SoMa" width="280" /></a><br />
+      <sub>Housing Permits and Affordable Housing</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <a href="https://github.com/city-of-san-francisco/vim3d-sf-starter#bay-wheels-bikeshare-pulse"><img src="https://raw.githubusercontent.com/city-of-san-francisco/assets/main/renders/bay-wheels.jpg" alt="Bay Wheels bike and dock availability across downtown San Francisco" width="280" /></a><br />
+      <sub>Bay Wheels Bikeshare Pulse</sub>
+    </td>
+    <td align="center" width="50%">
+      <a href="https://github.com/city-of-san-francisco/vim3d-sf-starter#street-tree-canopy-alamo-square-and-the-lower-haight"><img src="https://raw.githubusercontent.com/city-of-san-francisco/assets/main/renders/street-tree-canopy.jpg" alt="Street tree canopies around Alamo Square and the Lower Haight" width="280" /></a><br />
+      <sub>Street Tree Canopy</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <a href="https://github.com/city-of-san-francisco/vim3d-sf-starter#valencia-street-food-inspections-and-business-activity"><img src="https://raw.githubusercontent.com/city-of-san-francisco/assets/main/renders/corridor-health-aerial.jpg" alt="Aerial view of Valencia Street with historical food inspections and registered business activity" width="280" /></a><br />
+      <sub>Valencia Street Corridor</sub>
+    </td>
+    <td align="center" width="50%">
+      <a href="https://github.com/city-of-san-francisco/vim3d-sf-starter#sf-public-safety-pulse"><img src="https://raw.githubusercontent.com/city-of-san-francisco/assets/main/renders/sf-public-safety-pulse.jpg" alt="Fire and EMS calls and SFPD incident counts over SoMa intersections" width="280" /></a><br />
+      <sub>SF Public Safety Pulse</sub>
+    </td>
+  </tr>
+</table>
+
 ## Quick Start
 
 The fastest way to access San Francisco data is through **DataSF** (data.sfgov.org), the city's official open data portal powered by the Socrata Open Data API (SODA). Every dataset has an API endpoint following this pattern:
