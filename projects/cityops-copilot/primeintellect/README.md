@@ -18,7 +18,7 @@ Our system already produces “Top Actions” for SF open data. The verifier env
 Install `verifiers` into the CityOps Copilot venv:
 
 ```bash
-cd /Users/orbit/city-of-san-francisco/projects/cityops-copilot
+cd "$(git rev-parse --show-toplevel)/projects/cityops-copilot"
 source .venv/bin/activate
 pip install -r requirements-primeintellect.txt
 ```
@@ -28,7 +28,7 @@ pip install -r requirements-primeintellect.txt
 This runs the rubric directly against a sample “good” and “bad” model output:
 
 ```bash
-cd /Users/orbit/city-of-san-francisco/projects/cityops-copilot
+cd "$(git rev-parse --show-toplevel)/projects/cityops-copilot"
 source .venv/bin/activate
 PYTHONPATH=src:. python primeintellect/demo_verifier.py
 ```

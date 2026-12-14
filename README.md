@@ -10,6 +10,8 @@
 
 A comprehensive guide to publicly available APIs and open datasets for building applications on San Francisco civic data. All resources are free to use and cover city services, transportation, public safety, health, housing, business, and more.
 
+> San Francisco Data is an independent community project and is not affiliated with or endorsed by the City and County of San Francisco.
+
 ## DataSF in 3D
 
 Explore how [Vim3D San Francisco Starter](https://github.com/san-francisco-data/vim3d-sf-starter) turns DataSF and other public data into 3D views of housing, transportation, public services, and the coastal landscape.
