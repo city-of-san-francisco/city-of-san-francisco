@@ -14,7 +14,7 @@ A comprehensive guide to publicly available APIs and open datasets for building 
 
 ## DataSF in 3D
 
-Explore how [San Francisco 3D Starter](https://github.com/san-francisco-data/sf-3d) turns DataSF and other public data into 3D views of housing, transportation, public services, and the coastal landscape.
+Explore how [3D San Francisco](https://github.com/san-francisco-data/sf-3d) turns DataSF and other public data into 3D views of housing, transportation, public services, and the coastal landscape.
 
 In the [Vim3D scene coordinate system](https://github.com/pyramation/vim3d/blob/master/docs/SPEC.md#coordinate-system-and-units), 1 scene unit = 1 meter. The maps use +X east, +Y up, and −Z north.
 
