@@ -51,7 +51,7 @@ Join ASAP—this is the easiest way to communicate with the team, get updates, a
 
 ### Context
 
-All submissions must align with one of the three Challenge Tracks below. Leveraging [open data from the City of San Francisco](https://data.sfgov.org/), these tracks guide submissions across diverse facets of urban life and community growth.
+All submissions must align with one of the three Challenge Tracks below. Leveraging [open data from DataSF](https://data.sfgov.org/), these tracks guide submissions across diverse facets of urban life and community growth.
 
 Each track defines a theme of impact, not the scope of your idea—teams are free to build any solution using any of the open datasets linked above.
 
