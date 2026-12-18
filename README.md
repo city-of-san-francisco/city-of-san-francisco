@@ -21,15 +21,15 @@ In the [scene coordinate system](https://github.com/constructive-io/constructive
 <table>
   <tr>
     <td align="center" width="33%">
-      <a href="https://github.com/san-francisco-data/sf-3d/blob/main/.agents/skills/sf-zoning-envelope/SKILL.md"><img src="https://raw.githubusercontent.com/san-francisco-data/assets/main/renders/downtown-zoning.jpg" alt="Downtown zoning districts and translucent height envelopes" width="280" /></a><br />
+      <a href="https://github.com/san-francisco-data/sf-3d#downtown-zoning"><img src="https://raw.githubusercontent.com/san-francisco-data/assets/main/renders/downtown-zoning.jpg" alt="Downtown zoning districts and translucent height envelopes" width="280" /></a><br />
       <sub>Downtown Zoning</sub>
     </td>
     <td align="center" width="33%">
-      <a href="https://raw.githubusercontent.com/san-francisco-data/assets/main/renders/downtown-zoning-closeup.jpg"><img src="https://raw.githubusercontent.com/san-francisco-data/assets/main/renders/downtown-zoning-closeup.jpg" alt="Close-up of height envelopes and color-coded buildings" width="280" /></a><br />
+      <a href="https://github.com/san-francisco-data/sf-3d#downtown-zoning"><img src="https://raw.githubusercontent.com/san-francisco-data/assets/main/renders/downtown-zoning-closeup.jpg" alt="Close-up of height envelopes and color-coded buildings" width="280" /></a><br />
       <sub>Height Envelope Close-Up</sub>
     </td>
     <td align="center" width="33%">
-      <a href="https://raw.githubusercontent.com/san-francisco-data/assets/main/renders/downtown-zoning-live-before-after.jpg"><img src="https://raw.githubusercontent.com/san-francisco-data/assets/main/renders/downtown-zoning-live-before-after.jpg" alt="Live zoning layers before and during a camera pan" width="280" /></a><br />
+      <a href="https://github.com/san-francisco-data/sf-3d#downtown-zoning"><img src="https://raw.githubusercontent.com/san-francisco-data/assets/main/renders/downtown-zoning-live-before-after.jpg" alt="Live zoning layers before and during a camera pan" width="280" /></a><br />
       <sub>Live Layers While Panning</sub>
     </td>
   </tr>
@@ -39,7 +39,7 @@ In the [scene coordinate system](https://github.com/constructive-io/constructive
       <sub>Civic Pulse</sub>
     </td>
     <td align="center" width="33%">
-      <a href="https://github.com/san-francisco-data/sf-3d/blob/main/.agents/skills/embarcadero-flood-sim/SKILL.md"><img src="https://raw.githubusercontent.com/san-francisco-data/assets/main/renders/embarcadero-flood-storm-surge.jpg" alt="Modeled storm-surge inundation along the Embarcadero and at the Ferry Building" width="280" /></a><br />
+      <a href="https://github.com/san-francisco-data/sf-3d#embarcadero-flood-and-sea-level-rise-simulation"><img src="https://raw.githubusercontent.com/san-francisco-data/assets/main/renders/embarcadero-flood-storm-surge.jpg" alt="Modeled storm-surge inundation along the Embarcadero and at the Ferry Building" width="280" /></a><br />
       <sub>Embarcadero Flood Simulation</sub>
     </td>
     <td align="center" width="33%">
